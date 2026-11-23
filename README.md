@@ -413,7 +413,3 @@ MIT License - see LICENSE file for details.
 - **Community:** Join discussions in the MCP community channels
 
 ---
-
-**Built with ❤️ by MiniMax Agent**
-
-*Enabling AI-powered 3D creation through comprehensive Blender integration.*
